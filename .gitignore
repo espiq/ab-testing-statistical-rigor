@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Raw downloads (~300 MB) and the DuckDB warehouse (~1 GB) are reproducible with
+# `python -m abx download` / `python -m abx warehouse`
+data/raw/
+data/warehouse/
+data/scratch*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

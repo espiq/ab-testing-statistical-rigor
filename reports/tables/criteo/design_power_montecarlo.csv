@@ -1,0 +1,9 @@
+relative_mde,n_total,test,power
+0.05,13088032,pooled z,0.79025
+0.05,13088032,Fisher exact,0.79525
+0.1,3372637,pooled z,0.808
+0.1,3372637,Fisher exact,0.79925
+0.2,893208,pooled z,0.8065
+0.2,893208,Fisher exact,0.802
+0.4,248094,pooled z,0.791
+0.4,248094,Fisher exact,0.788

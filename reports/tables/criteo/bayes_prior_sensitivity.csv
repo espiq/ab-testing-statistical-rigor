@@ -1,0 +1,151 @@
+outcome,prior,n_total,p_t_better,loss_ship_t
+visit,"Uniform Beta(1,1)",1397,0.7019,0.0032761757288785644
+visit,"Uniform Beta(1,1)",2051,0.734075,0.002335317541606571
+visit,"Uniform Beta(1,1)",3011,0.819525,0.0011391116661708198
+visit,"Uniform Beta(1,1)",4420,0.872925,0.0005956280144237162
+visit,"Uniform Beta(1,1)",6488,0.9194,0.0002909141373105532
+visit,"Uniform Beta(1,1)",9523,0.94955,0.00013235395483409803
+visit,"Uniform Beta(1,1)",13978,0.9824,3.340016878678112e-05
+visit,"Uniform Beta(1,1)",20518,0.993725,8.813283430714473e-06
+visit,"Uniform Beta(1,1)",30117,0.9989,1.2054362299572298e-06
+visit,"Uniform Beta(1,1)",44207,0.9999,6.292331415646557e-08
+visit,"Uniform Beta(1,1)",64887,1.0,0.0
+visit,"Uniform Beta(1,1)",95241,1.0,0.0
+visit,"Uniform Beta(1,1)",139795,1.0,0.0
+visit,"Uniform Beta(1,1)",205191,1.0,0.0
+visit,"Uniform Beta(1,1)",301181,1.0,0.0
+visit,"Uniform Beta(1,1)",442072,1.0,0.0
+visit,"Uniform Beta(1,1)",648874,1.0,0.0
+visit,"Uniform Beta(1,1)",952417,1.0,0.0
+visit,"Uniform Beta(1,1)",1397958,1.0,0.0
+visit,"Uniform Beta(1,1)",2051923,1.0,0.0
+visit,"Uniform Beta(1,1)",3011811,1.0,0.0
+visit,"Uniform Beta(1,1)",4420734,1.0,0.0
+visit,"Uniform Beta(1,1)",6488750,1.0,0.0
+visit,"Uniform Beta(1,1)",9524184,1.0,0.0
+visit,"Uniform Beta(1,1)",13979592,1.0,0.0
+visit,"Jeffreys Beta(1/2,1/2)",1397,0.73705,0.002823319840967317
+visit,"Jeffreys Beta(1/2,1/2)",2051,0.760775,0.002011712519277467
+visit,"Jeffreys Beta(1/2,1/2)",3011,0.838425,0.0010068505977602498
+visit,"Jeffreys Beta(1/2,1/2)",4420,0.8868,0.0005205762441402092
+visit,"Jeffreys Beta(1/2,1/2)",6488,0.928275,0.0002453433228910277
+visit,"Jeffreys Beta(1/2,1/2)",9523,0.9523,0.00012365130887206417
+visit,"Jeffreys Beta(1/2,1/2)",13978,0.98335,3.285991511898328e-05
+visit,"Jeffreys Beta(1/2,1/2)",20518,0.994,8.400631079611057e-06
+visit,"Jeffreys Beta(1/2,1/2)",30117,0.99885,9.519727598465849e-07
+visit,"Jeffreys Beta(1/2,1/2)",44207,0.999925,4.764665649401988e-08
+visit,"Jeffreys Beta(1/2,1/2)",64887,1.0,0.0
+visit,"Jeffreys Beta(1/2,1/2)",95241,1.0,0.0
+visit,"Jeffreys Beta(1/2,1/2)",139795,1.0,0.0
+visit,"Jeffreys Beta(1/2,1/2)",205191,1.0,0.0
+visit,"Jeffreys Beta(1/2,1/2)",301181,1.0,0.0
+visit,"Jeffreys Beta(1/2,1/2)",442072,1.0,0.0
+visit,"Jeffreys Beta(1/2,1/2)",648874,1.0,0.0
+visit,"Jeffreys Beta(1/2,1/2)",952417,1.0,0.0
+visit,"Jeffreys Beta(1/2,1/2)",1397958,1.0,0.0
+visit,"Jeffreys Beta(1/2,1/2)",2051923,1.0,0.0
+visit,"Jeffreys Beta(1/2,1/2)",3011811,1.0,0.0
+visit,"Jeffreys Beta(1/2,1/2)",4420734,1.0,0.0
+visit,"Jeffreys Beta(1/2,1/2)",6488750,1.0,0.0
+visit,"Jeffreys Beta(1/2,1/2)",9524184,1.0,0.0
+visit,"Jeffreys Beta(1/2,1/2)",13979592,1.0,0.0
+visit,Sceptical (ESS 10k at pooled rate),1397,0.5467,0.0009797743630461425
+visit,Sceptical (ESS 10k at pooled rate),2051,0.574225,0.0008955205617940536
+visit,Sceptical (ESS 10k at pooled rate),3011,0.597675,0.0008049484378604554
+visit,Sceptical (ESS 10k at pooled rate),4420,0.64075,0.0006778144373210782
+visit,Sceptical (ESS 10k at pooled rate),6488,0.6999,0.0005119098048926643
+visit,Sceptical (ESS 10k at pooled rate),9523,0.75655,0.0003692759321286175
+visit,Sceptical (ESS 10k at pooled rate),13978,0.841925,0.00020019026376357423
+visit,Sceptical (ESS 10k at pooled rate),20518,0.91545,8.68374049194534e-05
+visit,Sceptical (ESS 10k at pooled rate),30117,0.96905,2.4900741229722534e-05
+visit,Sceptical (ESS 10k at pooled rate),44207,0.99405,4.006621633297135e-06
+visit,Sceptical (ESS 10k at pooled rate),64887,0.9996,1.5493318335357623e-07
+visit,Sceptical (ESS 10k at pooled rate),95241,1.0,0.0
+visit,Sceptical (ESS 10k at pooled rate),139795,1.0,0.0
+visit,Sceptical (ESS 10k at pooled rate),205191,1.0,0.0
+visit,Sceptical (ESS 10k at pooled rate),301181,1.0,0.0
+visit,Sceptical (ESS 10k at pooled rate),442072,1.0,0.0
+visit,Sceptical (ESS 10k at pooled rate),648874,1.0,0.0
+visit,Sceptical (ESS 10k at pooled rate),952417,1.0,0.0
+visit,Sceptical (ESS 10k at pooled rate),1397958,1.0,0.0
+visit,Sceptical (ESS 10k at pooled rate),2051923,1.0,0.0
+visit,Sceptical (ESS 10k at pooled rate),3011811,1.0,0.0
+visit,Sceptical (ESS 10k at pooled rate),4420734,1.0,0.0
+visit,Sceptical (ESS 10k at pooled rate),6488750,1.0,0.0
+visit,Sceptical (ESS 10k at pooled rate),9524184,1.0,0.0
+visit,Sceptical (ESS 10k at pooled rate),13979592,1.0,0.0
+conversion,"Uniform Beta(1,1)",1397,0.554725,0.0021259711623972896
+conversion,"Uniform Beta(1,1)",2051,0.28435,0.003537333870192105
+conversion,"Uniform Beta(1,1)",3011,0.4513,0.0017096058253746286
+conversion,"Uniform Beta(1,1)",4420,0.64705,0.0007110065787062383
+conversion,"Uniform Beta(1,1)",6488,0.5927,0.0006737550484060985
+conversion,"Uniform Beta(1,1)",9523,0.6504,0.0004355654058091075
+conversion,"Uniform Beta(1,1)",13978,0.7734,0.00019424714466183398
+conversion,"Uniform Beta(1,1)",20518,0.8277,0.00011096201925965839
+conversion,"Uniform Beta(1,1)",30117,0.876525,5.933360987731974e-05
+conversion,"Uniform Beta(1,1)",44207,0.936,2.194882656807781e-05
+conversion,"Uniform Beta(1,1)",64887,0.973125,6.504619910652133e-06
+conversion,"Uniform Beta(1,1)",95241,0.98985,1.8414853522540428e-06
+conversion,"Uniform Beta(1,1)",139795,0.997925,2.4857441094649957e-07
+conversion,"Uniform Beta(1,1)",205191,0.999825,1.0435217910569473e-08
+conversion,"Uniform Beta(1,1)",301181,0.999975,3.5967515185202906e-10
+conversion,"Uniform Beta(1,1)",442072,1.0,0.0
+conversion,"Uniform Beta(1,1)",648874,1.0,0.0
+conversion,"Uniform Beta(1,1)",952417,1.0,0.0
+conversion,"Uniform Beta(1,1)",1397958,1.0,0.0
+conversion,"Uniform Beta(1,1)",2051923,1.0,0.0
+conversion,"Uniform Beta(1,1)",3011811,1.0,0.0
+conversion,"Uniform Beta(1,1)",4420734,1.0,0.0
+conversion,"Uniform Beta(1,1)",6488750,1.0,0.0
+conversion,"Uniform Beta(1,1)",9524184,1.0,0.0
+conversion,"Uniform Beta(1,1)",13979592,1.0,0.0
+conversion,"Jeffreys Beta(1/2,1/2)",1397,0.762775,0.0008723778905531673
+conversion,"Jeffreys Beta(1/2,1/2)",2051,0.397625,0.0024231928062966863
+conversion,"Jeffreys Beta(1/2,1/2)",3011,0.5831,0.001103395307885529
+conversion,"Jeffreys Beta(1/2,1/2)",4420,0.75255,0.0004312291055277578
+conversion,"Jeffreys Beta(1/2,1/2)",6488,0.68945,0.0004517049108249251
+conversion,"Jeffreys Beta(1/2,1/2)",9523,0.727925,0.0003082313612330031
+conversion,"Jeffreys Beta(1/2,1/2)",13978,0.825725,0.00014027308167822072
+conversion,"Jeffreys Beta(1/2,1/2)",20518,0.8676,8.013141537621236e-05
+conversion,"Jeffreys Beta(1/2,1/2)",30117,0.899725,4.7584016463231315e-05
+conversion,"Jeffreys Beta(1/2,1/2)",44207,0.9489,1.6197321108109907e-05
+conversion,"Jeffreys Beta(1/2,1/2)",64887,0.97625,5.8399502176944045e-06
+conversion,"Jeffreys Beta(1/2,1/2)",95241,0.9921,1.329706912590937e-06
+conversion,"Jeffreys Beta(1/2,1/2)",139795,0.998175,1.9711301539769147e-07
+conversion,"Jeffreys Beta(1/2,1/2)",205191,0.9998,1.3945259022520723e-08
+conversion,"Jeffreys Beta(1/2,1/2)",301181,1.0,0.0
+conversion,"Jeffreys Beta(1/2,1/2)",442072,1.0,0.0
+conversion,"Jeffreys Beta(1/2,1/2)",648874,1.0,0.0
+conversion,"Jeffreys Beta(1/2,1/2)",952417,1.0,0.0
+conversion,"Jeffreys Beta(1/2,1/2)",1397958,1.0,0.0
+conversion,"Jeffreys Beta(1/2,1/2)",2051923,1.0,0.0
+conversion,"Jeffreys Beta(1/2,1/2)",3011811,1.0,0.0
+conversion,"Jeffreys Beta(1/2,1/2)",4420734,1.0,0.0
+conversion,"Jeffreys Beta(1/2,1/2)",6488750,1.0,0.0
+conversion,"Jeffreys Beta(1/2,1/2)",9524184,1.0,0.0
+conversion,"Jeffreys Beta(1/2,1/2)",13979592,1.0,0.0
+conversion,Sceptical (ESS 10k at pooled rate),1397,0.55955,0.00024366980588882026
+conversion,Sceptical (ESS 10k at pooled rate),2051,0.493225,0.0002980997295170982
+conversion,Sceptical (ESS 10k at pooled rate),3011,0.5418,0.00024942393117601686
+conversion,Sceptical (ESS 10k at pooled rate),4420,0.59245,0.00020471262249408494
+conversion,Sceptical (ESS 10k at pooled rate),6488,0.587975,0.00020097266761968352
+conversion,Sceptical (ESS 10k at pooled rate),9523,0.61715,0.0001752694385220154
+conversion,Sceptical (ESS 10k at pooled rate),13978,0.6871,0.00012616407684198184
+conversion,Sceptical (ESS 10k at pooled rate),20518,0.735675,9.468103667755623e-05
+conversion,Sceptical (ESS 10k at pooled rate),30117,0.789625,6.536874111597815e-05
+conversion,Sceptical (ESS 10k at pooled rate),44207,0.865775,3.4310548959033804e-05
+conversion,Sceptical (ESS 10k at pooled rate),64887,0.9308,1.3972544954233074e-05
+conversion,Sceptical (ESS 10k at pooled rate),95241,0.9706,4.632927999622045e-06
+conversion,Sceptical (ESS 10k at pooled rate),139795,0.99305,8.788635378702333e-07
+conversion,Sceptical (ESS 10k at pooled rate),205191,0.999225,6.119612196415474e-08
+conversion,Sceptical (ESS 10k at pooled rate),301181,1.0,0.0
+conversion,Sceptical (ESS 10k at pooled rate),442072,1.0,0.0
+conversion,Sceptical (ESS 10k at pooled rate),648874,1.0,0.0
+conversion,Sceptical (ESS 10k at pooled rate),952417,1.0,0.0
+conversion,Sceptical (ESS 10k at pooled rate),1397958,1.0,0.0
+conversion,Sceptical (ESS 10k at pooled rate),2051923,1.0,0.0
+conversion,Sceptical (ESS 10k at pooled rate),3011811,1.0,0.0
+conversion,Sceptical (ESS 10k at pooled rate),4420734,1.0,0.0
+conversion,Sceptical (ESS 10k at pooled rate),6488750,1.0,0.0
+conversion,Sceptical (ESS 10k at pooled rate),9524184,1.0,0.0
+conversion,Sceptical (ESS 10k at pooled rate),13979592,1.0,0.0

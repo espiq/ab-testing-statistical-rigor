@@ -1,0 +1,1104 @@
+{
+  "design": {
+    "n_control": 2096937,
+    "n_treatment": 11882655,
+    "treatment_share": 0.8500001287591226,
+    "allocation_inflation_vs_50_50": 1.9607856998303126,
+    "achieved_mde": {
+      "visit": {
+        "baseline": 0.03820095691954503,
+        "mde_abs": 0.00040353751982444535,
+        "mde_rel": 0.010563544800051344
+      },
+      "conversion": {
+        "baseline": 0.0019375880152813366,
+        "mde_abs": 9.369158694117506e-05,
+        "mde_rel": 0.04835475147567482
+      }
+    },
+    "montecarlo_power": [
+      {
+        "relative_mde": 0.05,
+        "n_total": 13088032,
+        "test": "pooled z",
+        "power": 0.79025
+      },
+      {
+        "relative_mde": 0.05,
+        "n_total": 13088032,
+        "test": "Fisher exact",
+        "power": 0.79525
+      },
+      {
+        "relative_mde": 0.1,
+        "n_total": 3372637,
+        "test": "pooled z",
+        "power": 0.808
+      },
+      {
+        "relative_mde": 0.1,
+        "n_total": 3372637,
+        "test": "Fisher exact",
+        "power": 0.79925
+      },
+      {
+        "relative_mde": 0.2,
+        "n_total": 893208,
+        "test": "pooled z",
+        "power": 0.8065
+      },
+      {
+        "relative_mde": 0.2,
+        "n_total": 893208,
+        "test": "Fisher exact",
+        "power": 0.802
+      },
+      {
+        "relative_mde": 0.4,
+        "n_total": 248094,
+        "test": "pooled z",
+        "power": 0.791
+      },
+      {
+        "relative_mde": 0.4,
+        "n_total": 248094,
+        "test": "Fisher exact",
+        "power": 0.788
+      }
+    ]
+  },
+  "validity": {
+    "srm_chi2": 1.817775848947767e-06,
+    "srm_p": 0.9989242531217909,
+    "srm_alarm": false,
+    "observed_share": 0.8500001287591226,
+    "max_abs_smd": 0.048836346705714066,
+    "n_features_smd_over_threshold": 0,
+    "c2st": {
+      "auc": 0.5095733680786786,
+      "se_null": 0.00021622564703162035,
+      "z": 44.27489620266278,
+      "p_value": 0.0
+    },
+    "propensity_quantiles": {
+      "p01": 0.8419538580698877,
+      "p50": 0.8483288429209597,
+      "p99": 0.894327008364359
+    },
+    "file_blocks_pure": 89,
+    "file_block_visit_rate_range": [
+      9.299331163489395e-05,
+      0.08812841569143609
+    ]
+  },
+  "aa": {
+    "reps": 20000,
+    "table": [
+      {
+        "outcome": "visit",
+        "n_per_arm": 1000,
+        "expected_events_per_arm": 38.20095691954503,
+        "method": "Pooled z",
+        "false_positive_rate": 0.0479,
+        "ci_coverage": NaN
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 1000,
+        "expected_events_per_arm": 38.20095691954503,
+        "method": "Wald",
+        "false_positive_rate": 0.0479,
+        "ci_coverage": 0.9521
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 1000,
+        "expected_events_per_arm": 38.20095691954503,
+        "method": "Fisher exact",
+        "false_positive_rate": 0.0372,
+        "ci_coverage": NaN
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 1000,
+        "expected_events_per_arm": 38.20095691954503,
+        "method": "Newcombe",
+        "false_positive_rate": NaN,
+        "ci_coverage": 0.95245
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 1000,
+        "expected_events_per_arm": 38.20095691954503,
+        "method": "Agresti-Caffo",
+        "false_positive_rate": NaN,
+        "ci_coverage": 0.95375
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 5000,
+        "expected_events_per_arm": 191.00478459772515,
+        "method": "Pooled z",
+        "false_positive_rate": 0.05045,
+        "ci_coverage": NaN
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 5000,
+        "expected_events_per_arm": 191.00478459772515,
+        "method": "Wald",
+        "false_positive_rate": 0.05045,
+        "ci_coverage": 0.94955
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 5000,
+        "expected_events_per_arm": 191.00478459772515,
+        "method": "Fisher exact",
+        "false_positive_rate": 0.04555,
+        "ci_coverage": NaN
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 5000,
+        "expected_events_per_arm": 191.00478459772515,
+        "method": "Newcombe",
+        "false_positive_rate": NaN,
+        "ci_coverage": 0.9497
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 5000,
+        "expected_events_per_arm": 191.00478459772515,
+        "method": "Agresti-Caffo",
+        "false_positive_rate": NaN,
+        "ci_coverage": 0.95
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 20000,
+        "expected_events_per_arm": 764.0191383909006,
+        "method": "Pooled z",
+        "false_positive_rate": 0.0467,
+        "ci_coverage": NaN
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 20000,
+        "expected_events_per_arm": 764.0191383909006,
+        "method": "Wald",
+        "false_positive_rate": 0.0467,
+        "ci_coverage": 0.9533
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 20000,
+        "expected_events_per_arm": 764.0191383909006,
+        "method": "Fisher exact",
+        "false_positive_rate": 0.0444,
+        "ci_coverage": NaN
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 20000,
+        "expected_events_per_arm": 764.0191383909006,
+        "method": "Newcombe",
+        "false_positive_rate": NaN,
+        "ci_coverage": 0.9534
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 20000,
+        "expected_events_per_arm": 764.0191383909006,
+        "method": "Agresti-Caffo",
+        "false_positive_rate": NaN,
+        "ci_coverage": 0.95355
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 100000,
+        "expected_events_per_arm": 3820.0956919545033,
+        "method": "Pooled z",
+        "false_positive_rate": 0.0497,
+        "ci_coverage": NaN
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 100000,
+        "expected_events_per_arm": 3820.0956919545033,
+        "method": "Wald",
+        "false_positive_rate": 0.0497,
+        "ci_coverage": 0.9503
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 100000,
+        "expected_events_per_arm": 3820.0956919545033,
+        "method": "Fisher exact",
+        "false_positive_rate": 0.0485,
+        "ci_coverage": NaN
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 100000,
+        "expected_events_per_arm": 3820.0956919545033,
+        "method": "Newcombe",
+        "false_positive_rate": NaN,
+        "ci_coverage": 0.95035
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 100000,
+        "expected_events_per_arm": 3820.0956919545033,
+        "method": "Agresti-Caffo",
+        "false_positive_rate": NaN,
+        "ci_coverage": 0.95035
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 500000,
+        "expected_events_per_arm": 19100.478459772516,
+        "method": "Pooled z",
+        "false_positive_rate": 0.04825,
+        "ci_coverage": NaN
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 500000,
+        "expected_events_per_arm": 19100.478459772516,
+        "method": "Wald",
+        "false_positive_rate": 0.04825,
+        "ci_coverage": 0.95175
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 500000,
+        "expected_events_per_arm": 19100.478459772516,
+        "method": "Fisher exact",
+        "false_positive_rate": 0.04755,
+        "ci_coverage": NaN
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 500000,
+        "expected_events_per_arm": 19100.478459772516,
+        "method": "Newcombe",
+        "false_positive_rate": NaN,
+        "ci_coverage": 0.95175
+      },
+      {
+        "outcome": "visit",
+        "n_per_arm": 500000,
+        "expected_events_per_arm": 19100.478459772516,
+        "method": "Agresti-Caffo",
+        "false_positive_rate": NaN,
+        "ci_coverage": 0.95175
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 1000,
+        "expected_events_per_arm": 1.9375880152813365,
+        "method": "Pooled z",
+        "false_positive_rate": 0.03845,
+        "ci_coverage": NaN
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 1000,
+        "expected_events_per_arm": 1.9375880152813365,
+        "method": "Wald",
+        "false_positive_rate": 0.03845,
+        "ci_coverage": 0.96155
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 1000,
+        "expected_events_per_arm": 1.9375880152813365,
+        "method": "Fisher exact",
+        "false_positive_rate": 0.00475,
+        "ci_coverage": NaN
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 1000,
+        "expected_events_per_arm": 1.9375880152813365,
+        "method": "Newcombe",
+        "false_positive_rate": NaN,
+        "ci_coverage": 0.9842
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 1000,
+        "expected_events_per_arm": 1.9375880152813365,
+        "method": "Agresti-Caffo",
+        "false_positive_rate": NaN,
+        "ci_coverage": 0.99525
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 5000,
+        "expected_events_per_arm": 9.687940076406683,
+        "method": "Pooled z",
+        "false_positive_rate": 0.0506,
+        "ci_coverage": NaN
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 5000,
+        "expected_events_per_arm": 9.687940076406683,
+        "method": "Wald",
+        "false_positive_rate": 0.0506,
+        "ci_coverage": 0.9494
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 5000,
+        "expected_events_per_arm": 9.687940076406683,
+        "method": "Fisher exact",
+        "false_positive_rate": 0.0298,
+        "ci_coverage": NaN
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 5000,
+        "expected_events_per_arm": 9.687940076406683,
+        "method": "Newcombe",
+        "false_positive_rate": NaN,
+        "ci_coverage": 0.95815
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 5000,
+        "expected_events_per_arm": 9.687940076406683,
+        "method": "Agresti-Caffo",
+        "false_positive_rate": NaN,
+        "ci_coverage": 0.95865
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 20000,
+        "expected_events_per_arm": 38.75176030562673,
+        "method": "Pooled z",
+        "false_positive_rate": 0.0482,
+        "ci_coverage": NaN
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 20000,
+        "expected_events_per_arm": 38.75176030562673,
+        "method": "Wald",
+        "false_positive_rate": 0.0482,
+        "ci_coverage": 0.9518
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 20000,
+        "expected_events_per_arm": 38.75176030562673,
+        "method": "Fisher exact",
+        "false_positive_rate": 0.03585,
+        "ci_coverage": NaN
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 20000,
+        "expected_events_per_arm": 38.75176030562673,
+        "method": "Newcombe",
+        "false_positive_rate": NaN,
+        "ci_coverage": 0.9543
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 20000,
+        "expected_events_per_arm": 38.75176030562673,
+        "method": "Agresti-Caffo",
+        "false_positive_rate": NaN,
+        "ci_coverage": 0.9547
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 100000,
+        "expected_events_per_arm": 193.75880152813366,
+        "method": "Pooled z",
+        "false_positive_rate": 0.0494,
+        "ci_coverage": NaN
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 100000,
+        "expected_events_per_arm": 193.75880152813366,
+        "method": "Wald",
+        "false_positive_rate": 0.0494,
+        "ci_coverage": 0.9506
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 100000,
+        "expected_events_per_arm": 193.75880152813366,
+        "method": "Fisher exact",
+        "false_positive_rate": 0.04425,
+        "ci_coverage": NaN
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 100000,
+        "expected_events_per_arm": 193.75880152813366,
+        "method": "Newcombe",
+        "false_positive_rate": NaN,
+        "ci_coverage": 0.9508
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 100000,
+        "expected_events_per_arm": 193.75880152813366,
+        "method": "Agresti-Caffo",
+        "false_positive_rate": NaN,
+        "ci_coverage": 0.95105
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 500000,
+        "expected_events_per_arm": 968.7940076406683,
+        "method": "Pooled z",
+        "false_positive_rate": 0.04875,
+        "ci_coverage": NaN
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 500000,
+        "expected_events_per_arm": 968.7940076406683,
+        "method": "Wald",
+        "false_positive_rate": 0.04875,
+        "ci_coverage": 0.95125
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 500000,
+        "expected_events_per_arm": 968.7940076406683,
+        "method": "Fisher exact",
+        "false_positive_rate": 0.0458,
+        "ci_coverage": NaN
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 500000,
+        "expected_events_per_arm": 968.7940076406683,
+        "method": "Newcombe",
+        "false_positive_rate": NaN,
+        "ci_coverage": 0.95145
+      },
+      {
+        "outcome": "conversion",
+        "n_per_arm": 500000,
+        "expected_events_per_arm": 968.7940076406683,
+        "method": "Agresti-Caffo",
+        "false_positive_rate": NaN,
+        "ci_coverage": 0.9515
+      }
+    ]
+  },
+  "itt": {
+    "visit": {
+      "method": "AIPW",
+      "estimate": 0.007459207233576203,
+      "se": 0.000127822951456859,
+      "ci_low": 0.007208678852323148,
+      "ci_high": 0.007709735614829258,
+      "p_value": 0.0,
+      "relative_lift": 0.18435663351863107,
+      "relative_lift_se": 0.003655811604978197,
+      "relative_lift_ci": [
+        0.17719124277287382,
+        0.19152202426438833
+      ],
+      "baseline_aipw": 0.040460747688920995,
+      "naive_diff": 0.010342403129198284,
+      "naive_se": 0.00014631642098864926,
+      "naive_relative_lift": 0.27073675539019604,
+      "naive_relative_ci": [
+        0.26156617437512963,
+        0.2799739992231647
+      ],
+      "se_ratio_aipw_vs_naive": 0.8736063293044537,
+      "p_holm": 0.0,
+      "reject_h0": true
+    },
+    "conversion": {
+      "method": "AIPW",
+      "estimate": 0.0010163552330009682,
+      "se": 3.425633644273471e-05,
+      "ci_low": 0.0009492140473309212,
+      "ci_high": 0.0010834964186710152,
+      "p_value": 1.9225615713400142e-193,
+      "relative_lift": 0.5005083084956872,
+      "relative_lift_se": 0.02396642217352096,
+      "relative_lift_ci": [
+        0.4535341210355861,
+        0.5474824959557882
+      ],
+      "baseline_aipw": 0.002030646076696899,
+      "naive_diff": 0.0011518730521316279,
+      "naive_se": 3.437168357507502e-05,
+      "naive_relative_lift": 0.5944881177252619,
+      "naive_relative_ci": [
+        0.5436975782271105,
+        0.6469497610321502
+      ],
+      "se_ratio_aipw_vs_naive": 0.9966441232915354,
+      "p_holm": 1.9225615713400142e-193,
+      "reject_h0": true
+    }
+  },
+  "itt_table": [
+    {
+      "outcome": "visit",
+      "method": "Wald",
+      "estimate": 0.010342403129198284,
+      "se": 0.00014631642098864926,
+      "ci_low": 0.010055628213713731,
+      "ci_high": 0.010629178044682837,
+      "p_value": "0.0"
+    },
+    {
+      "outcome": "visit",
+      "method": "Newcombe score",
+      "estimate": 0.010342403129198284,
+      "se": NaN,
+      "ci_low": 0.010054923573979113,
+      "ci_high": 0.010628476373911467,
+      "p_value": NaN
+    },
+    {
+      "outcome": "visit",
+      "method": "Agresti-Caffo",
+      "estimate": 0.010342403129198284,
+      "se": NaN,
+      "ci_low": 0.010055262527211388,
+      "ci_high": 0.010628814801555565,
+      "p_value": NaN
+    },
+    {
+      "outcome": "visit",
+      "method": "Bootstrap (multinomial)",
+      "estimate": 0.010342403129198284,
+      "se": 0.0001476900322183103,
+      "ci_low": 0.010057804125901081,
+      "ci_high": 0.010635235538504343,
+      "p_value": NaN
+    },
+    {
+      "outcome": "visit",
+      "method": "Permutation (exact)",
+      "estimate": 0.010342403129198284,
+      "se": NaN,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "p_value": 9.999000099990002e-05
+    },
+    {
+      "outcome": "visit",
+      "method": "IPW (Hajek)",
+      "estimate": 0.007559608879479776,
+      "se": 0.0001542631712751899,
+      "ci_low": 0.00725725861963947,
+      "ci_high": 0.007861959139320081,
+      "p_value": 0.0
+    },
+    {
+      "outcome": "visit",
+      "method": "Outcome regression",
+      "estimate": 0.007506220108451353,
+      "se": 0.000127822951456859,
+      "ci_low": 0.007255691727198298,
+      "ci_high": 0.007756748489704408,
+      "p_value": 0.0
+    },
+    {
+      "outcome": "visit",
+      "method": "AIPW (doubly robust)",
+      "estimate": 0.007459207233576203,
+      "se": 0.000127822951456859,
+      "ci_low": 0.007208678852323148,
+      "ci_high": 0.007709735614829258,
+      "p_value": 0.0
+    },
+    {
+      "outcome": "conversion",
+      "method": "Wald",
+      "estimate": 0.0011518730521316279,
+      "se": 3.437168357507502e-05,
+      "ci_low": 0.0010845057902364738,
+      "ci_high": 0.001219240314026782,
+      "p_value": "3.194105972880377e-246"
+    },
+    {
+      "outcome": "conversion",
+      "method": "Newcombe score",
+      "estimate": 0.0011518730521316279,
+      "se": NaN,
+      "ci_low": 0.0010837661723808922,
+      "ci_high": 0.0012185181457768956,
+      "p_value": NaN
+    },
+    {
+      "outcome": "conversion",
+      "method": "Agresti-Caffo",
+      "estimate": 0.0011518730521316279,
+      "se": NaN,
+      "ci_low": 0.001084107782253421,
+      "ci_high": 0.0012188555193883798,
+      "p_value": NaN
+    },
+    {
+      "outcome": "conversion",
+      "method": "Bootstrap (multinomial)",
+      "estimate": 0.0011518730521316279,
+      "se": 3.426446416902041e-05,
+      "ci_low": 0.0010848735844285527,
+      "ci_high": 0.0012192040747689033,
+      "p_value": NaN
+    },
+    {
+      "outcome": "conversion",
+      "method": "Permutation (exact)",
+      "estimate": 0.0011518730521316279,
+      "se": NaN,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "p_value": 9.999000099990002e-05
+    },
+    {
+      "outcome": "conversion",
+      "method": "IPW (Hajek)",
+      "estimate": 0.000999702166615101,
+      "se": 3.643038138439823e-05,
+      "ci_low": 0.0009282999311586219,
+      "ci_high": 0.0010711044020715798,
+      "p_value": 8.789959889705075e-166
+    },
+    {
+      "outcome": "conversion",
+      "method": "Outcome regression",
+      "estimate": 0.0010670340608674262,
+      "se": 3.425633644273471e-05,
+      "ci_low": 0.0009998928751973793,
+      "ci_high": 0.0011341752465374732,
+      "p_value": 5.312161227537164e-213
+    },
+    {
+      "outcome": "conversion",
+      "method": "AIPW (doubly robust)",
+      "estimate": 0.0010163552330009682,
+      "se": 3.425633644273471e-05,
+      "ci_low": 0.0009492140473309212,
+      "ci_high": 0.0010834964186710152,
+      "p_value": 1.9225615713400142e-193
+    }
+  ],
+  "cace": {
+    "compliance_rate": 0.036036727482199896,
+    "visit": {
+      "cace": 0.21164229771800783,
+      "cace_se": 0.003608973379620194,
+      "cace_ci": [
+        0.20456870989395226,
+        0.2187158855420634
+      ],
+      "cace_naive": 0.2869961800584377,
+      "cace_naive_se": 0.004100064313945933,
+      "itt": 0.007459207233576203,
+      "itt_se": 0.000127822951456859,
+      "exposed_rate": 0.4145376589166114,
+      "complier_counterfactual_rate": 0.20289536119860355,
+      "complier_relative_lift": 1.043110579107042
+    },
+    "conversion": {
+      "cace": 0.028837348269638824,
+      "cace_se": 0.000970541828799231,
+      "cace_ci": [
+        0.026935086285192332,
+        0.030739610254085316
+      ],
+      "cace_naive": 0.03196386388582561,
+      "cace_naive_se": 0.0009518825521158752,
+      "itt": 0.0010163552330009682,
+      "itt_se": 3.425633644273471e-05,
+      "exposed_rate": 0.053784106937685074,
+      "complier_counterfactual_rate": 0.02494675866804625,
+      "complier_relative_lift": 1.1559557156648148
+    }
+  },
+  "ratio_metric": {
+    "by_arm": {
+      "0": {
+        "cvr_per_visit": 0.05072092878097497,
+        "se_delta": 0.0007752838539357861,
+        "se_binomial_over_visits": 0.000775283853935786
+      },
+      "1": {
+        "cvr_per_visit": 0.06364332968115058,
+        "se_delta": 0.0003214218821377094,
+        "se_binomial_over_visits": 0.0003214218821377094
+      }
+    },
+    "diff": 0.012922400900175608,
+    "se": 0.0008392717560423876,
+    "ci": [
+      0.011277428258332528,
+      0.014567373542018688
+    ]
+  },
+  "heterogeneity": {
+    "n_hypotheses": 54,
+    "discoveries": {
+      "bonferroni": 52,
+      "holm": 53,
+      "bh": 53,
+      "by": 52,
+      "raw": 53
+    },
+    "cate": {
+      "visit": {
+        "blp": {
+          "beta_ate": 0.007459207233576267,
+          "se_ate": 0.00012770943572661307,
+          "beta_het": 0.7124309056906798,
+          "se_het": 0.012694431873504173,
+          "p_het": 0.0
+        },
+        "gates": [
+          {
+            "group": 1,
+            "tau_hat_mean": -0.010628693030402923,
+            "estimate": 0.005300115398090759,
+            "se": 0.0005727984370646337,
+            "n": 1396562
+          },
+          {
+            "group": 2,
+            "tau_hat_mean": -0.00022559482329682361,
+            "estimate": 0.00036278510380037966,
+            "se": 0.0001334959106365911,
+            "n": 1399331
+          },
+          {
+            "group": 3,
+            "tau_hat_mean": -1.2626586326624841e-05,
+            "estimate": 0.0002659652246002045,
+            "se": 7.873482912854865e-05,
+            "n": 1397436
+          },
+          {
+            "group": 4,
+            "tau_hat_mean": 0.0001060607460269056,
+            "estimate": 0.0003901617827702489,
+            "se": 8.20851336543278e-05,
+            "n": 1383566
+          },
+          {
+            "group": 5,
+            "tau_hat_mean": 0.0002185476254093034,
+            "estimate": 0.000343101373885824,
+            "se": 8.595486095431297e-05,
+            "n": 1411580
+          },
+          {
+            "group": 6,
+            "tau_hat_mean": 0.0004229605962928685,
+            "estimate": 0.000510047810471912,
+            "se": 0.00011883808577463532,
+            "n": 1397936
+          },
+          {
+            "group": 7,
+            "tau_hat_mean": 0.000926338425883579,
+            "estimate": 0.00105073325301921,
+            "se": 0.00017186676293590552,
+            "n": 1399243
+          },
+          {
+            "group": 8,
+            "tau_hat_mean": 0.002590622762232928,
+            "estimate": 0.0022263593021989336,
+            "se": 0.00027856804234655826,
+            "n": 1397761
+          },
+          {
+            "group": 9,
+            "tau_hat_mean": 0.01039159820102685,
+            "estimate": 0.009358365151434575,
+            "se": 0.0005003773484084972,
+            "n": 1398207
+          },
+          {
+            "group": 10,
+            "tau_hat_mean": 0.07125867460690481,
+            "estimate": 0.05478742988694181,
+            "se": 0.0009458520895613996,
+            "n": 1397970
+          }
+        ]
+      },
+      "conversion": {
+        "blp": {
+          "beta_ate": 0.001016355233000969,
+          "se_ate": 3.4243879837935e-05,
+          "beta_het": 0.32422984863082194,
+          "se_het": 0.026336796797551486,
+          "p_het": 3.956458679090447e-35
+        },
+        "gates": [
+          {
+            "group": 1,
+            "tau_hat_mean": -0.0028056265505318704,
+            "estimate": 0.0018615018311044767,
+            "se": 0.00015265039094095525,
+            "n": 1390411
+          },
+          {
+            "group": 2,
+            "tau_hat_mean": -2.1757594337736993e-05,
+            "estimate": 4.205259853432898e-05,
+            "se": 2.7609066839219434e-05,
+            "n": 1383871
+          },
+          {
+            "group": 3,
+            "tau_hat_mean": 1.0268483409761826e-05,
+            "estimate": 3.720156843719158e-05,
+            "se": 2.2303956736954183e-05,
+            "n": 1399214
+          },
+          {
+            "group": 4,
+            "tau_hat_mean": 2.5753481146937006e-05,
+            "estimate": 3.8338181709839956e-05,
+            "se": 1.623493491354641e-05,
+            "n": 1415619
+          },
+          {
+            "group": 5,
+            "tau_hat_mean": 3.653542239504181e-05,
+            "estimate": 2.4881544993715102e-05,
+            "se": 2.1278199155749145e-05,
+            "n": 1388071
+          },
+          {
+            "group": 6,
+            "tau_hat_mean": 5.397262909717354e-05,
+            "estimate": 4.848749686284638e-05,
+            "se": 2.2474269116228988e-05,
+            "n": 1407885
+          },
+          {
+            "group": 7,
+            "tau_hat_mean": 0.00010017306159129445,
+            "estimate": 8.39077566316269e-05,
+            "se": 3.033159041021022e-05,
+            "n": 1399401
+          },
+          {
+            "group": 8,
+            "tau_hat_mean": 0.0001993963560397726,
+            "estimate": 0.00014860977066880022,
+            "se": 4.7299881588744106e-05,
+            "n": 1399071
+          },
+          {
+            "group": 9,
+            "tau_hat_mean": 0.0006592283994175236,
+            "estimate": 0.0005821971146124688,
+            "se": 7.731586314960575e-05,
+            "n": 1397474
+          },
+          {
+            "group": 10,
+            "tau_hat_mean": 0.012391078143376961,
+            "estimate": 0.007302943750893656,
+            "se": 0.00028737023499266455,
+            "n": 1398575
+          }
+        ]
+      }
+    }
+  },
+  "forking_paths": {
+    "groups": 27,
+    "reps": 2000,
+    "none": {
+      "mean_false_discoveries": 1.3865,
+      "p_at_least_one": 0.581
+    },
+    "holm": {
+      "mean_false_discoveries": 0.055,
+      "p_at_least_one": 0.039
+    },
+    "bh": {
+      "mean_false_discoveries": 0.1305,
+      "p_at_least_one": 0.05
+    }
+  },
+  "bayes": {
+    "visit": {
+      "Uniform Beta(1,1)": {
+        "post_mean_t": 0.048543436034550184,
+        "post_mean_c": 0.03820139737016671,
+        "p_t_better": 1.0,
+        "diff_mean": 0.010341741157228166,
+        "diff_ci": [
+          0.010054635085457762,
+          0.01062761969944329
+        ],
+        "lift_median": 0.270722922021135,
+        "lift_ci": [
+          0.2615570563116811,
+          0.2799558551502474
+        ],
+        "lift_hdi": [
+          0.26149974984053337,
+          0.27989493271277066
+        ],
+        "p_lift_in_rope": 0.0,
+        "p_lift_above_rope": 1.0,
+        "loss_ship_t": 0.0,
+        "loss_keep_c": 0.010341741157228166,
+        "ship": true
+      },
+      "Jeffreys Beta(1/2,1/2)": {
+        "post_mean_t": 0.04854339804164995,
+        "post_mean_c": 0.03820117714496089,
+        "p_t_better": 1.0,
+        "diff_mean": 0.010342144907354333,
+        "diff_ci": [
+          0.010055085686535912,
+          0.010628294051914858
+        ],
+        "lift_median": 0.27072845455646244,
+        "lift_ci": [
+          0.26159121499498156,
+          0.27996540057526975
+        ],
+        "lift_hdi": [
+          0.2616979204618697,
+          0.28006183646709926
+        ],
+        "p_lift_in_rope": 0.0,
+        "p_lift_above_rope": 1.0,
+        "loss_ship_t": 0.0,
+        "loss_keep_c": 0.010342144907354333,
+        "ship": true
+      },
+      "Sceptical (ESS 10k at pooled rate)": {
+        "post_mean_t": 0.04854205558044949,
+        "post_mean_c": 0.03824268120456873,
+        "p_t_better": 1.0,
+        "diff_mean": 0.010298733762702463,
+        "diff_ci": [
+          0.010013080125889416,
+          0.01058464718520121
+        ],
+        "lift_median": 0.2692946480010888,
+        "lift_ci": [
+          0.2601954021912619,
+          0.27850741448835337
+        ],
+        "lift_hdi": [
+          0.260148899372743,
+          0.2784552968184433
+        ],
+        "p_lift_in_rope": 0.0,
+        "p_lift_above_rope": 1.0,
+        "loss_ship_t": 0.0,
+        "loss_keep_c": 0.010298733762702463,
+        "ship": true
+      },
+      "AIPW + sceptical normal prior": {
+        "prior_sd_abs": 0.0008092149537784199,
+        "post_mean": 0.007277622469622123,
+        "post_sd": 0.00012625752336510427,
+        "p_t_better": 1.0,
+        "shrinkage_vs_aipw": 0.024343708153959143
+      }
+    },
+    "conversion": {
+      "Uniform Beta(1,1)": {
+        "post_mean_t": 0.00308954470368033,
+        "post_mean_c": 0.0019380630528594298,
+        "p_t_better": 1.0,
+        "diff_mean": 0.0011514638455591185,
+        "diff_ci": [
+          0.0010838420932192505,
+          0.0012184565511444943
+        ],
+        "lift_median": 0.5942663641390058,
+        "lift_ci": [
+          0.5436892845954308,
+          0.6468764505165542
+        ],
+        "lift_hdi": [
+          0.5430697694214413,
+          0.6461559344797723
+        ],
+        "p_lift_in_rope": 0.0,
+        "p_lift_above_rope": 1.0,
+        "loss_ship_t": 0.0,
+        "loss_keep_c": 0.0011514638455591185,
+        "ship": true
+      },
+      "Jeffreys Beta(1/2,1/2)": {
+        "post_mean_t": 0.0030895028855501667,
+        "post_mean_c": 0.0019378255341836526,
+        "p_t_better": 1.0,
+        "diff_mean": 0.0011515588895089596,
+        "diff_ci": [
+          0.0010838172062362199,
+          0.0012183052925197014
+        ],
+        "lift_median": 0.5944205387674097,
+        "lift_ci": [
+          0.5437785294904309,
+          0.646768393898482
+        ],
+        "lift_hdi": [
+          0.5432003386996556,
+          0.6461463642398642
+        ],
+        "p_lift_in_rope": 0.0,
+        "p_lift_above_rope": 1.0,
+        "loss_ship_t": 0.0,
+        "loss_keep_c": 0.0011515588895089596,
+        "ship": true
+      },
+      "Sceptical (ESS 10k at pooled rate)": {
+        "post_mean_t": 0.003089315783782433,
+        "post_mean_c": 0.0019422350087254976,
+        "p_t_better": 1.0,
+        "diff_mean": 0.0011470415706108252,
+        "diff_ci": [
+          0.0010794907023794545,
+          0.001214106712568951
+        ],
+        "lift_median": 0.5906618570672534,
+        "lift_ci": [
+          0.5403461348324496,
+          0.6431801389478419
+        ],
+        "lift_hdi": [
+          0.5387896551383919,
+          0.641494422861203
+        ],
+        "p_lift_in_rope": 0.0,
+        "p_lift_above_rope": 1.0,
+        "loss_ship_t": 0.0,
+        "loss_keep_c": 0.0011470415706108252,
+        "ship": true
+      },
+      "AIPW + sceptical normal prior": {
+        "prior_sd_abs": 4.061292153393798e-05,
+        "post_mean": 0.0005938511169656674,
+        "post_sd": 2.6185263007163493e-05,
+        "p_t_better": 1.0,
+        "shrinkage_vs_aipw": 0.41570516126313717
+      }
+    }
+  }
+}
